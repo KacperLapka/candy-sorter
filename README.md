@@ -100,7 +100,7 @@ Do rozpoznania koloru potrzebne są **wszystkie sześć kanałów**; w trybach o
 |---|---|---|
 | 1 | `0x49` widoczny na I2C, sensor odpowiada jako AS7262 | skan magistrali I2C |
 | 2 | Rozpoznawanie kolorów z trafnością ≥ 80% na 50 cukierkach | przebieg testowy, liczenie ręczne |
-| 3 | Cykl ≤ 5 s, przepustowość ≥ 40 szt./min | stoper, 100 cukierków |
+| 3 | Cykl ≤ 5 s, przepustowość ≥ 10 szt./min | stoper, 100 cukierków |
 | 4 | Brak cukierka nie blokuje pracy (ponowna próba, potem zatrzymanie) | test z pustym wejściem |
 | 5 | 15 min pracy ciągłej bez zawieszenia | przebieg 300+ cukierków |
 | 6 | Błąd I2C zatrzymuje serwa | odpięcie SDA w trakcie pracy |
